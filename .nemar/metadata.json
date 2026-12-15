@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ASZED - The African Schizophrenia EEG Dataset",
-  "description": "The African Schizophrenia EEG Dataset (ASZED) comprises 1932 raw EEG recordings from 153 participants (76 individuals with schizophrenia and 77 healthy controls) recruited at two hospital sites in Osun State, Nigeria. Recordings were acquired with two EEG systems (Contec KT-2400 and BrainMaster Discovery24-E) during eyes-closed resting state, arithmetic working-memory, auditory oddball (mismatch negativity), and 40 Hz auditory steady-state response paradigms. Clinical assessments (MINI, PANSS, WHODAS 2.0) and demographics accompany the recordings.",
-  "methods_description": "EEG was recorded with a Contec KT-2400 (200 Hz, 24 channels) and a BrainMaster Discovery24-E (256 Hz, 19 EEG channels, linked-ears reference) using the 10-20 system. Sessions included eyes-closed resting state, arithmetic working-memory, auditory oddball/mismatch negativity, and 40 Hz auditory steady-state response tasks. Only default device filters were applied. Clinical assessment used the MINI, PANSS and WHODAS 2.0.",
+  "description": "The African Schizophrenia EEG Dataset (ASZED) comprises 1932 raw EEG recordings from 153 participants (76 individuals with schizophrenia and 77 healthy controls) recruited at two hospital sites in Osun State, Nigeria. Recordings were acquired with two EEG systems during resting state, arithmetic working-memory, auditory oddball (mismatch negativity), and 40 Hz auditory steady-state paradigms. Clinical assessments (MINI, PANSS, WHODAS 2.0) and demographics accompany the data, supporting schizophrenia research in an underrepresented population.",
+  "methods_description": "EEG was recorded with a Contec KT-2400 (200 Hz, 24 channels) and a BrainMaster Discovery24-E (256 Hz, 20 channels) using the 10-20 system, across multiple sessions per participant. Paradigms included eyes-closed rest, arithmetic working-memory, auditory oddball/MMN, and 40 Hz ASSR. Only default device filters were applied, with no offline processing. Participants were assessed with the MINI, PANSS, and WHODAS 2.0.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -87,5 +87,5 @@
     ".json",
     ".tsv"
   ],
-  "source_hash": "541fb3b06f6de91d7b822f42480551acc5b1b2855dbe81febd5006bce0676760"
+  "source_hash": "e05b200877b68ae8310c017f0f2c23693b3f36744d8079accdcd36fb0df6cb38"
 }
