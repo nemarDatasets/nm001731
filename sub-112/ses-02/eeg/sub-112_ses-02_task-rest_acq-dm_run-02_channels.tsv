@@ -1,0 +1,22 @@
+name	type	units	description
+EEG Fp1-LE	EEG	uV	n/a
+EEG Fp2-LE	EEG	uV	n/a
+EEG F3-LE	EEG	uV	n/a
+EEG F4-LE	EEG	uV	n/a
+EEG C3-LE	EEG	uV	n/a
+EEG C4-LE	EEG	uV	n/a
+EEG P3-LE	EEG	uV	n/a
+EEG P4-LE	EEG	uV	n/a
+EEG O1-LE	EEG	uV	n/a
+EEG O2-LE	EEG	uV	n/a
+EEG F7-LE	EEG	uV	n/a
+EEG F8-LE	EEG	uV	n/a
+EEG T3-LE	EEG	uV	n/a
+EEG T4-LE	EEG	uV	n/a
+EEG T5-LE	EEG	uV	n/a
+EEG T6-LE	EEG	uV	n/a
+EEG Fz-LE	EEG	uV	n/a
+EEG Cz-LE	EEG	uV	n/a
+EEG Pz-LE	EEG	uV	n/a
+EEG A2-LE	REF	uV	n/a
+EDF Annotations	MISC	n/a	n/a

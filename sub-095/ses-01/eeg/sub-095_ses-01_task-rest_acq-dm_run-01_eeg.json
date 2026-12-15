@@ -1,0 +1,15 @@
+{
+  "TaskName": "eyes-closed resting state",
+  "SamplingFrequency": 0.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "linked mastoids (A1+A2)",
+  "EEGChannelCount": 19,
+  "EOGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 2,
+  "RecordingDuration": 5.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "BrainMaster Technologies",
+  "ManufacturersModelName": "Discovery24-E",
+  "SoftwareFilters": "n/a"
+}

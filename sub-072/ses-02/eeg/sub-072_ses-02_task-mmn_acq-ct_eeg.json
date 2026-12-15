@@ -1,0 +1,15 @@
+{
+  "TaskName": "auditory oddball task (mismatch negativity)",
+  "SamplingFrequency": 0.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "unknown",
+  "EEGChannelCount": 19,
+  "EOGChannelCount": 2,
+  "EMGChannelCount": 1,
+  "MiscChannelCount": 3,
+  "RecordingDuration": 35.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "Contec Medical Systems",
+  "ManufacturersModelName": "KT-2400",
+  "SoftwareFilters": "n/a"
+}

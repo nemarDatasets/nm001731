@@ -1,0 +1,7 @@
+1.0.0 2026-12-15
+  - Initial BIDS release from Zenodo record 10.5281/zenodo.14178398 (version 1).
+  - 153 subjects, 434 sessions, 1932 EDF recordings, 8.916 h total.
+  - Two acquisition streams: acq-ct (Contec KT-2400, 200 Hz, Protocol P1.1,
+    n=76) and acq-dm (BrainMaster Discovery24-E, 256 Hz, Protocol P1.2, n=77).
+  - EDF header privacy fields anonymized; demographics from .gnr sidecars
+    placed in participants.tsv.

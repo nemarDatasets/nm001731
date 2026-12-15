@@ -1,0 +1,32 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "species": {
+    "Description": "Biological species",
+    "Levels": {
+      "homo sapiens": "Human"
+    }
+  },
+  "age": {
+    "Description": "Age in years at time of recording",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "group": {
+    "Description": "Clinical group",
+    "Levels": {
+      "Patient": "Schizophrenia patient",
+      "Control": "Healthy control"
+    }
+  },
+  "site": {
+    "Description": "Recording institution"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "Name": "ASZED - The African Schizophrenia EEG Dataset",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Mosaku, K.S.",
+    "Olateju, E. O.",
+    "Ayodele, K.P.",
+    "Akinsulore, A.",
+    "Ajiboye, P.O.",
+    "Ayorinde, A.",
+    "Agboola, O.",
+    "Obayiuwana, E.",
+    "Akinwale, O. B.",
+    "Oyekunle, W. A."
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/14178398",
+      "DOI": "10.5281/zenodo.14178398",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.dib.2025.111934"
+  ],
+  "EthicsApprovals": [
+    "All experimental procedures received approval from the Obafemi Awolowo University Teaching Hospital College Ethics Committee."
+  ]
+}

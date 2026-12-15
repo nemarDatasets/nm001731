@@ -1,0 +1,15 @@
+{
+  "TaskName": "arithmetic working memory task",
+  "SamplingFrequency": 0.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "unknown",
+  "EEGChannelCount": 19,
+  "EOGChannelCount": 2,
+  "EMGChannelCount": 1,
+  "MiscChannelCount": 3,
+  "RecordingDuration": 120.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "Contec Medical Systems",
+  "ManufacturersModelName": "KT-2400",
+  "SoftwareFilters": "n/a"
+}
