@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ASZED - The African Schizophrenia EEG Dataset",
-  "description": "ASZED is an open EEG dataset from indigenous African populations for schizophrenia research, comprising 1932 raw recordings from 153 participants (76 patients with schizophrenia and 77 healthy controls) recruited at two hospital units in Osun State, Nigeria. Recordings were acquired with two systems (Contec KT-2400 and BrainMaster Discovery24-E) during eyes-closed resting state, arithmetic working-memory, auditory oddball/mismatch negativity, and 40 Hz auditory steady-state paradigms. Clinical assessments (MINI, PANSS, WHODAS 2.0) accompany the data.",
-  "methods_description": "EEG was recorded with a Contec KT-2400 (200 Hz, 24 channels) and a BrainMaster Discovery24-E (256 Hz, 20 channels) using the 10-20 system, across multiple sessions per participant. Paradigms included eyes-closed rest, an arithmetic working-memory task, an auditory oddball/mismatch negativity task, and a 40 Hz auditory steady-state response. Only default device filter settings were applied, with no offline processing. Clinical assessment used MINI, PANSS, and WHODAS 2.0.",
+  "description": "The African Schizophrenia EEG Dataset (ASZED) contains 1932 raw EEG recordings from 153 participants (76 individuals with schizophrenia and 77 healthy controls) recruited at two hospital units in Osun State, Nigeria. Recordings were acquired with two systems (Contec KT-2400 and BrainMaster Discovery24-E) during eyes-closed rest, an arithmetic working-memory task, an auditory oddball/mismatch negativity paradigm, and a 40 Hz auditory steady-state response. Clinical assessments (MINI, PANSS, WHODAS 2.0) and demographics accompany the data, supporting schizophrenia research in underrepresented African populations.",
+  "methods_description": "EEG was recorded with a Contec KT-2400 (200 Hz, 24 channels) and a BrainMaster Discovery24-E (256 Hz, 20 channels, linked-ears reference) using the 10-20 system. Multi-phase protocols included eyes-closed resting state, arithmetic working-memory, auditory oddball/mismatch negativity, and 40 Hz auditory steady-state stimulation. Only default device filters were applied, with no offline processing. Participants were assessed with the MINI, PANSS, and WHODAS 2.0.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -84,8 +84,11 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
-    ".tsv"
+    ".md",
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "852817a46a0b63db32c02023e98c9d4910c26fcb53faad790870403d90ffc790"
+  "source_hash": "352326a18bf438d97b10f11b4840bea585eec52b233ba4be1cd2e1978c8672a5"
 }
